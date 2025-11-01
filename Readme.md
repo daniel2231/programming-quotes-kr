@@ -262,13 +262,28 @@ TODO: 추후 더 좋은 카테고리 분류로 개선
 
 ### 터미널 시작 메시지
 
-```typescript
-// .bashrc 또는 .zshrc에 추가
+```javascript
+// 원하는 경로/start-message.js
 import { getRandomQuote } from 'programming-quotes-ko';
 
 const quote = getRandomQuote();
-console.log(`\n"${quote.quote_kr}" - ${quote.author_kr}\n`);
+console.log('--- Welcome back, 000 ---');
+console.log(`\"${quote.quote}\"`);
+console.log(`- ${quote.author}`);
+console.log('-----------------------------');
 ```
+
+터미널 설정 파일에 다음 줄을 추가하세요:
+
+```bash
+# 예시) ~/.zshrc
+
+if command -v node &> /dev/null; then
+  node ~/scripts/start-message.js
+fi
+```
+
+![alt text](./public/screenshot.png "터미널 시작 메시지 예시")
 
 ## 개발
 
