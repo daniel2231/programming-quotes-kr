@@ -1,0 +1,716 @@
+[
+	{
+		"quote": "Computers are useless. They can only give you answers.",
+		"author": "Pablo Picasso",
+		"quote_kr": "컴퓨터는 쓸모가 없다. 그것은 그냥 대답만 할 수 있다.",
+		"author_kr": "파블로 피카소",
+		"category": "Computers"
+	},
+	{
+		"quote": "A computer is like a bikini. It creates a lot of speculation.",
+		"author": "Sam Ewing",
+		"quote_kr": "컴퓨터는 비키니 같다. 무성한 추측만 만들어낸다.",
+		"author_kr": "샘 이윙",
+		"category": "Computers"
+	},
+	{
+		"quote": "When people got computers, they invented weapons of mass destruction.",
+		"author": "Janet Reno",
+		"quote_kr": "사람들은 컴퓨터를 갖게 되자 대량 살상무기를 새로 만들어 냈다.",
+		"author_kr": "자넷 레노",
+		"category": "Computers"
+	},
+	{
+		"quote": "Working with computers is great. They don't argue, they remember everything, and they don't drink my beer.",
+		"author": "Paul Leary",
+		"quote_kr": "컴퓨터랑 일하는 건 엄청 멋있다. 누구랑 싸우지도 않고, 모든 걸 대신 기억해 주기도 하고, 내 맥주를 뺏어 마시지도 않는다.",
+		"author_kr": "폴 리어리",
+		"category": "Computers"
+	},
+	{
+		"quote": "If cars followed computer development, a Rolls-Royce would cost $100, get a million miles per gallon, and explode once a year, killing everyone inside.",
+		"author": "Robert X. Cringely",
+		"quote_kr": "자동차가 컴퓨터 개발공정을 따랐다면, 롤스로이스는 100달러 쯤에 살 수 있고 연비도 백만마일 정도 되었을 거다. 하지만 아마 1년에 한 번씩 폭발해 버리는 살인기계가 되었을거다.",
+		"author_kr": "로버트 X. 크링글리",
+		"category": "Computers"
+	},
+	{
+		"quote": "Computers are getting smarter all the time. Scientists tell us that soon they will be able to talk to us. (And by 'they', I mean 'computers'. I doubt scientists will ever talk to us.)",
+		"author": "Dave Barry",
+		"quote_kr": "컴퓨터는 점점 더 똑똑해지고 있다. 과학자들은 곧 그들이 우리에게 말을 걸게 될거라고 한다. 참고로, 여기에서 그들이란 '컴퓨터'를 말한다. 과학자가 우리에게 말할 리는 없으니까.",
+		"author_kr": "데이브 배리",
+		"category": "Computer Intelligence"
+	},
+	{
+		"quote": "I've noticed that the fear of computers being smarter than us disappeared about the same time MS-DOS was released.",
+		"author": "Larry DeLuca",
+		"quote_kr": "나는 컴퓨터가 똑똑해져서 세계를 지배할 거라는 공포가 거의 모든 세계에서 사라졌다는 걸 알게 되었다. 정확히 MS-DOS의 배포 시점과 일치한다.",
+		"author_kr": "래리 델루카",
+		"category": "Computer Intelligence"
+	},
+	{
+		"quote": "The question of whether computers can think is like the question of whether submarines can swim.",
+		"author": "Edsger W. Dijkstra",
+		"quote_kr": "컴퓨터가 생각할 수 있을까? 이렇게 묻는 건 잠수함이 물 속을 다닐 수 있을까? 라고 묻는 것과 같다.",
+		"author_kr": "에츠허르 다익스트라",
+		"category": "Computer Intelligence"
+	},
+	{
+		"quote": "It's ridiculous to live 100 years and only be able to remember 300 MB. You can't even store a CD. The human condition is really becoming more obsolete every minute.",
+		"author": "Marvin Minsky",
+		"quote_kr": "100년을 살면서 단지 300 MB 밖에 기억하지 못한다는 건 너무 가혹하다. CD 한 장보다 못하지 않나? 인간의 조건은 정말 더 초라해지고 있다.",
+		"author_kr": "마빈 민스키",
+		"category": "Computer Intelligence"
+	},
+	{
+		"quote": "R2D2, you know better than to trust a strange computer!",
+		"author": "C3PO",
+		"quote_kr": "메인 컴퓨터가 말했나, R2D2? 낯선 컴퓨터는 믿지 않는게 좋아.",
+		"author_kr": "C3PO",
+		"category": "Trust"
+	},
+	{
+		"quote": "Never trust a computer you can't throw out a window.",
+		"author": "Steve Wozniak",
+		"quote_kr": "창 밖으로 집어던질 수 없는 컴퓨터는 절대 믿지 마라.",
+		"author_kr": "스티브 워즈니악",
+		"category": "Trust"
+	},
+	{
+		"quote": "Hardware: the parts of a computer that can be kicked.",
+		"author": "Jeff Pesis",
+		"quote_kr": "하드웨어: 사람이 발로 걷어찰 수 있는 부분.",
+		"author_kr": "제프 페시스",
+		"category": "Hardware"
+	},
+	{
+		"quote": "Most software today is very much like an Egyptian pyramid with millions of bricks piled on top of each other, with no structural integrity, but just done by brute force and thousands of slaves.",
+		"author": "Alan Kay",
+		"quote_kr": "오늘날의 소프트웨어는 대부분 구조적 고민없이 그냥 벽돌 한 장씩 쌓아올린 피라미드와 같다. 더구나 수천 만의 노예와 폭력들로 쌓아 올려지기까지 했다.",
+		"author_kr": "앨런 케이",
+		"category": "Software"
+	},
+	{
+		"quote": "I finally figured out what 'upward compatible' means. It means we get to keep all our old mistakes.",
+		"author": "Dennie van Tassel",
+		"quote_kr": "나는 드디어 '상위 호환성'이 의미하는 걸 알게 되었다. 그건 옛날 실수까지 그대로 유지되어야 한다는 뜻이다. 젠장!",
+		"author_kr": "데니 반 태슬",
+		"category": "Software"
+	},
+	{
+		"quote": "Berkeley is famous for two products: LSD and UNIX. We don't believe this to be a coincidence.",
+		"author": "Jeremy S. Anderson",
+		"quote_kr": "버클리가 만든 유명한 제품 두 개가 있다. 바로 LSD와 UNIX 다. 우리는 이것이 우연의 일치라고 믿을 수 없다.",
+		"author_kr": "제레미 S. 앤더슨",
+		"category": "Operating Systems"
+	},
+	{
+		"quote": "January 19, 2038, 3:14:07 AM - The End of Unix Time",
+		"author": "Anonymous",
+		"quote_kr": "2038년 1월 19일 오전 3시 14분 07초 – Unix 세상의 끝",
+		"author_kr": "익명",
+		"category": "Operating Systems"
+	},
+	{
+		"quote": "Damn. Now all operating systems are the same.",
+		"author": "Brian Valentine",
+		"quote_kr": "젠장. 이젠 운영 시스템이 모두 똑같아졌다.",
+		"author_kr": "브라이언 발렌타인",
+		"category": "Operating Systems"
+	},
+	{
+		"quote": "Microsoft released Windows XP and everyone praised it as 'the most reliable Windows ever!' But to me it sounded like: 'Asparagus is the most reliable vegetable I've ever seen!'",
+		"author": "Dave Barry",
+		"quote_kr": "MS 가 Windows XP를 내어 놓자 모든 사람들은 이렇게 극찬했다. '이제까지 출시된 것들 중에서 가장 신뢰성이 높은 윈도우다!' 하지만 나에게는 이렇게 들렸다. '아스파라거스는 이제까지 본 것들 중에서 가장 확실한 채소다!'",
+		"author_kr": "데이브 배리",
+		"category": "Operating Systems"
+	},
+	{
+		"quote": "The Internet? Is that thing still around?",
+		"author": "Homer Simpson",
+		"quote_kr": "인터넷, 그게 아직도 있어?",
+		"author_kr": "호머 심슨",
+		"category": "Internet"
+	},
+	{
+		"quote": "The Web is like her. Everywhere I turn, there's a button that wants to be pressed.",
+		"author": "Nytwind",
+		"quote_kr": "웹은 마치 그녀같아. 내가 어디로 돌아눕든 항상 눌러주길 원하는 버튼들이 있거든.",
+		"author_kr": "나이트윈드",
+		"category": "Internet"
+	},
+	{
+		"quote": "There are already millions of monkeys at millions of typewriters, and Usenet is nothing like Shakespeare.",
+		"author": "Blair Houghton",
+		"quote_kr": "이미 수백만 개의 타자기 앞에는 수백만 원숭이들이 앉아 있지만 '유즈넷'에는 세익스피어가 없다.",
+		"author_kr": "블레어 호튼",
+		"category": "Internet"
+	},
+	{
+		"quote": "The most amazing achievement of the software industry is its continuing cancellation of the steady and staggering gains made by the hardware industry.",
+		"author": "Henry Petroski",
+		"quote_kr": "소프트웨어 산업의 가장 놀라운 성과는 하드웨어 산업이 이루어 놓은 성과들을 착실하게 갉아 먹고 있다는 것이다.",
+		"author_kr": "헨리 페트로스키",
+		"category": "Software Industry"
+	},
+	{
+		"quote": "True innovation comes from small startups that can create a market but lack the power to own it.",
+		"author": "Timm Martin",
+		"quote_kr": "진정한 혁신이란 시장을 만들 수는 있지만 소유할 힘은 없는, 작은 스타트업으로부터 일어난다.",
+		"author_kr": "팀 마틴",
+		"category": "Software Industry"
+	},
+	{
+		"quote": "In science, we stand on the shoulders of giants. In software, we stand on each other's toes.",
+		"author": "Alan Cooper",
+		"quote_kr": "과학을 이야기할 땐, 마치 거인의 어깨 위에 거인이 올라 서있는 것처럼 대단하게 말한다. 하지만, 소프트웨어를 이야기할 땐, 난쟁이 발가락 위에 난쟁이가 서있는 것처럼 매우 대수롭지 않게 말한다.",
+		"author_kr": "앨런 쿠퍼",
+		"category": "Software Industry"
+	},
+	{
+		"quote": "This is not about bits, bytes and protocols, but about profits and losses and margins.",
+		"author": "Lou Gerstner",
+		"quote_kr": "이것은 bit, bytes, protocol에 대한 것이 아니다. 이익과 손실, 그리고 마진에 대한 이야기다.",
+		"author_kr": "루 거스트너",
+		"category": "Software Industry"
+	},
+	{
+		"quote": "We are Microsoft. Resistance is futile. You will be assimilated.",
+		"author": "Bumper Sticker",
+		"quote_kr": "우리는 마이크로소프트다. 저항은 소용없다. 모두 우리에게 동화될 것이다.",
+		"author_kr": "범퍼 스티커",
+		"category": "Software Industry"
+	},
+	{
+		"quote": "The probability of a successful demo is inversely proportional to the number of people watching and directly proportional to the amount of money involved.",
+		"author": "Mark Gibbs",
+		"quote_kr": "데모가 아무리 매끄럽다고 하더라도 완벽한 프리젠테이션을 할 확률은, 지켜보는 사람의 숫자에 반비례 하고 투입되는 돈에 정비례 한다.",
+		"author_kr": "마크 깁스",
+		"category": "Software Demos"
+	},
+	{
+		"quote": "All patents are just bullshit. There's no point in reading them. They're just about whether the owner decides to enforce them.",
+		"author": "Linus Torvalds",
+		"quote_kr": "모든 특허는 헛소리다. 그걸 읽느라 시간을 낭비할 필요가 없다. 왜냐하면 특허란, 소유권자가 그렇게 할거냐 말거냐 결심하는 것에 좌우되기 때문이다.",
+		"author_kr": "리누스 토발즈",
+		"category": "Software Patents"
+	},
+	{
+		"quote": "Controlling complexity is the essence of computer programming.",
+		"author": "Brian Kernighan",
+		"quote_kr": "복잡성을 통제하는 것이 컴퓨터 프로그래밍의 기초다.",
+		"author_kr": "브라이언 커니헨",
+		"category": "Complexity"
+	},
+	{
+		"quote": "Complexity kills. It sucks the life out of developers, it makes products difficult to plan, build and test, it introduces security challenges, and it causes end-user and administrator frustration.",
+		"author": "Ray Ozzie",
+		"quote_kr": "복잡성은 개발자들의 삶을 갉아먹는다. 제품 기획, 제작, 테스트 전 과정을 어렵게 만든다. 보안을 위협하고 사용자와 운영자를 좌절시켜 버린다.",
+		"author_kr": "레이 오지",
+		"category": "Complexity"
+	},
+	{
+		"quote": "There are two ways of constructing a software design: One way is to make it so simple that there are obviously no deficiencies, and the other way is to make it so complicated that there are no obvious deficiencies.",
+		"author": "C.A.R. Hoare",
+		"quote_kr": "소프트웨어 설계를 잘하는 두 가지 방법이 있다. 첫째는 빠진 게 없는지 쉽게 확인할 수 있도록 최대한 단순하게 만드는 것이고, 둘째는 빠진 게 없는지 확인할 수 없도록 최대한 복잡하게 만드는 것이다.",
+		"author_kr": "C.A.R. 호어",
+		"category": "Complexity"
+	},
+	{
+		"quote": "The function of good software is to make the complex appear to be simple.",
+		"author": "Grady Booch",
+		"quote_kr": "좋은 소프트웨어의 기능이란, 복잡한 것을 간단하게 보이도록 만드는 것이다.",
+		"author_kr": "그래디 부치",
+		"category": "Complexity"
+	},
+	{
+		"quote": "Don't blame yourself if following the manual doesn't work. The real idiots are the programmers who made it. And we call them 'experts' and 'computer professionals'.",
+		"author": "Walter Mossberg",
+		"quote_kr": "책을 보고 따라 해도 안된다고 스스로 자책하지 마라. 진짜 바보들은 그렇게 만든 개발자들이다. 사람들이 기껏 컴퓨터까지 사주는데도 말이다. 그런데 우리는 그들을 '전문가', '컴퓨터 전문가'라고 부른다.",
+		"author_kr": "월터 모스버그",
+		"category": "Ease of Use"
+	},
+	{
+		"quote": "IT companies try to make software more 'user-friendly'. But their best accomplishment is putting 'user-friendly' on the brochure.",
+		"author": "Bill Gates",
+		"quote_kr": "IT 회사들은 소프트웨어를 더욱 '사용자 친화적'으로 만들려고 한다. 하지만, 그 중에서 가장 잘한 일은 브로셔에 '사용자 친화적' 이라고 적어놓은거다.",
+		"author_kr": "빌 게이츠",
+		"category": "Ease of Use"
+	},
+	{
+		"quote": "There was a man who wanted computers to be as easy as his telephone. His wish came true when phone usage became as complicated as computers.",
+		"author": "Bjarne Stroustrup",
+		"quote_kr": "컴퓨터가 핸드폰과 비슷한 수준까지 쉬워지기를 바랐던 남자가 있었다. 그런데 전화기 사용법이 컴퓨터만큼 어려워지면서 그 소원이 자연스레 이루어지게 되었다.",
+		"author_kr": "비야네 스트롭스트룹",
+		"category": "Ease of Use"
+	},
+	{
+		"quote": "Any fool can use a computer. Many do.",
+		"author": "Ted Nelson",
+		"quote_kr": "컴퓨터는 어떤 바보라도 사용할 수 있다. 그래서 많은 사람들이 컴퓨터를 사용한다.",
+		"author_kr": "테드 넬슨",
+		"category": "Users"
+	},
+	{
+		"quote": "There are only two industries that call their customers 'users': illegal drugs and IT.",
+		"author": "Edward Tufte",
+		"quote_kr": "고객을 '유저'라고 부르는 딱 두 개의 산업이 있다. – 마약, IT.",
+		"author_kr": "에드워드 터프티",
+		"category": "Users"
+	},
+	{
+		"quote": "Programmers are in a race with the Universe to create bigger and better idiot-proof programs, while the Universe is trying to create bigger and better idiots. So far, the Universe is winning.",
+		"author": "Rich Cook",
+		"quote_kr": "프로그래머들은 더 많은 멍청이를 만들지 않기 위해 'the Universe'와 경쟁하고 있지만, the Universe는 더 많은 멍청이를 만들기 위해 애쓰고 있다. 그런데 아직까지는 the Universe 가 이기고 있다.",
+		"author_kr": "리치 쿡",
+		"category": "Programmers"
+	},
+	{
+		"quote": "We know about the three great virtues of a programmer: laziness, impatience and hubris.",
+		"author": "Larry Wall",
+		"quote_kr": "우리는 프로그래머 3대 미덕을 잘 알고 있다. – 게으름, 괴팍함, 그리고 자만심.",
+		"author_kr": "래리 월",
+		"category": "Programmers"
+	},
+	{
+		"quote": "The trouble with programmers is that you can never tell what a programmer is doing until it's too late.",
+		"author": "Seymour Cray",
+		"quote_kr": "프로그래머의 문제점은 일이 너무 늦어질 때까지, 뭘하고 있는지 절대 물어볼 수 없다는 거다.",
+		"author_kr": "시모어 크레이",
+		"category": "Programmers"
+	},
+	{
+		"quote": "People thought they hated computers. But what they really hated were programmers.",
+		"author": "Larry Niven",
+		"quote_kr": "사람들은 그들이 컴퓨터를 미워할 거라고 생각했다. 하지만 그들이 진짜로 미워하는 건 프로그래머들이었다.",
+		"author_kr": "래리 니븐",
+		"category": "Programmers"
+	},
+	{
+		"quote": "People were confused why something so expensive and fancy was so useless. But I recently understood: programmers are smart people doing dumb things, and computers are dumb things doing smart things. They're a perfect match.",
+		"author": "Bill Bryson",
+		"quote_kr": "오랫동안 사람들은, 그렇게 비싸고 멋있는 것이 왜 그렇게 쓸모가 없는지 혼란스러워 했다. 그런데 나는 최근 그 심정을 이해하게 되었다. 프로그래머는 바보 같은 일을 하는 똑똑한 사람들인 반면, 컴퓨터는 엄청 똑똑한 일을 하는 바보 상자이기 때문이다. 정말 찰떡 궁합이다.",
+		"author_kr": "빌 브라이슨",
+		"category": "Programmers"
+	},
+	{
+		"quote": "Studying brushes and colors doesn't make you a great painter. Studying computer science doesn't make you a great programmer.",
+		"author": "Eric Raymond",
+		"quote_kr": "붓과 색을 공부한다고 훌륭한 화가가 되지 않듯, 컴퓨터과학을 공부한다고 훌륭한 프로그래머가 되지는 않는다.",
+		"author_kr": "에릭 레이먼드",
+		"category": "Programmers"
+	},
+	{
+		"quote": "A hacker is someone who can do alone in a few months what 7-8 developers struggle to do in a year. IBM reported that these programmers can be 100 times more productive than others.",
+		"author": "Peter Seebach",
+		"quote_kr": "해커란 7,8명의 개발자들이 1년 동안 어렵게 개발하는 것들을, 몇달 만에 혼자서 개발할 수 있는 사람을 말한다. IBM은 이런 프로그래머는 다른 이들보다 100배 이상 더 많은 일을 할 수 있다고 보고했었다.",
+		"author_kr": "피터 시박",
+		"category": "Programmers"
+	},
+	{
+		"quote": "The best programmers are not marginally better than merely good ones. They are an order of magnitude better, measured by whatever standard: creativity, speed, design ability, problem-solving ability.",
+		"author": "Randall E. Stross",
+		"quote_kr": "최고의 프로그래머는 그냥 좋은 프로그래머들보다 조금 더 나은 게 아니다. 그들은 어떻게 측정하던 간에 보통 사람들 보다 한 자리 수 이상이다: 창의력, 스피드, 설계능력, 문제해결 능력까지.",
+		"author_kr": "랜들 E. 스트로스",
+		"category": "Programmers"
+	},
+	{
+		"quote": "A great mechanic gets paid several times more than an average mechanic, but a great coder is worth 10,000 times more than an average coder.",
+		"author": "Bill Gates",
+		"quote_kr": "훌륭한 기계공은 일반 기계공보다 몇배의 급여를 더 높이 받는다. 그러나 훌륭한 코드를 만들어내는 개발자는 일반적인 개발자보다 1만배 이상의 가치가 있다.",
+		"author_kr": "빌 게이츠",
+		"category": "Programmers"
+	},
+	{
+		"quote": "Don't worry if it doesn't work right. If everything did, you'd be out of a job.",
+		"author": "Mosher's Law of Software Engineering",
+		"quote_kr": "올바로 작동하지 않는다고 걱정하지 마라. 모든 게 잘 되었다면, 내가 할 일이 없어진다.",
+		"author_kr": "모셔의 소프트웨어 엔지니어링 법칙",
+		"category": "Programming"
+	},
+	{
+		"quote": "Measuring programming progress by lines of code is like measuring aircraft building progress by weight.",
+		"author": "Bill Gates",
+		"quote_kr": "코드 수를 기준으로 프로그램 진척도를 측정하는 것은, 무게로 비행기 제작 진척도를 측정하는 것과 같다.",
+		"author_kr": "빌 게이츠",
+		"category": "Programming"
+	},
+	{
+		"quote": "Coding is somewhere between grave robbing and management in social occupations.",
+		"author": "Gerald Weinberg",
+		"quote_kr": "'코딩'이란 사회 직업에서 '도굴'보다는 위이면서, '관리'의 바로 밑 어디엔가 위치하는 직업이다.",
+		"author_kr": "제럴드 와인버그",
+		"category": "Programming"
+	},
+	{
+		"quote": "First learn computer science and theory. Then learn programming style. Then forget all that. Just hack.",
+		"author": "George Carrette",
+		"quote_kr": "처음에는 컴퓨터과학과 이론을 배워라. 그리고는 프로그래밍 스타일을 익혀라. 그리고는 모두 잊어버려라. 그저 해킹하라.",
+		"author_kr": "조지 캐리트",
+		"category": "Programming"
+	},
+	{
+		"quote": "First, solve the problem. Then, write the code.",
+		"author": "John Johnson",
+		"quote_kr": "먼저 문제를 풀고 그 다음에 개발을 하라.",
+		"author_kr": "존 존슨",
+		"category": "Programming"
+	},
+	{
+		"quote": "Optimism is dangerous for programmers. Only feedback is the solution.",
+		"author": "Kent Beck",
+		"quote_kr": "'낙관론'은 프로그래머라는 직업 관점에서 위험하다. 오직 '피드백'만이 해결책이다.",
+		"author_kr": "켄트 벡",
+		"category": "Programming"
+	},
+	{
+		"quote": "Humans write loops, God writes recursion.",
+		"author": "L. Peter Deutsch",
+		"quote_kr": "사람은 반복문을 쓰고, 신은 재귀함수를 쓴다.",
+		"author_kr": "L. 피터 도이치",
+		"category": "Programming"
+	},
+	{
+		"quote": "The good thing about Boolean is that even if you're wrong, you're only off by one bit.",
+		"author": "Anonymous",
+		"quote_kr": "Boolean 이 좋은 건 당신이 설령 잘못했더라도 한 bit만 바꾸면 된다는 것이다.",
+		"author_kr": "익명",
+		"category": "Programming"
+	},
+	{
+		"quote": "Should array indices start at 0 or 1? My compromise of 0.5 was rejected without, I thought, proper consideration.",
+		"author": "Stan Kelly-Bootle",
+		"quote_kr": "Array는 꼭 0이나 1에서 시작해야 하나? 내 생각에는 0.5 에서 시작하면 어떨까? … 라는 내 의견은 충분한 검토 없이 기각된 것 같다.",
+		"author_kr": "스탠 켈리-부틀",
+		"category": "Programming"
+	},
+	{
+		"quote": "There are only two kinds of programming languages: those people complain about and those nobody uses.",
+		"author": "Bjarne Stroustrup",
+		"quote_kr": "세상에는 딱 두 가지 프로그래밍 언어가 있다. 사람들이 욕하는 언어와 아무도 사용하지 않는 언어.",
+		"author_kr": "비야네 스트롭스트룹",
+		"category": "Programming Languages"
+	},
+	{
+		"quote": "If PHP is a small evil committed conspicuously by amateurs, Perl is a large evil committed invisibly by skilled but deranged professionals.",
+		"author": "Jon Ribbens",
+		"quote_kr": "PHP가 아마츄어에 의해 눈에 띄게 저질러지는 작은 악이라면, Perl은 숙련되었지만 비정상적인 프로페셔널들에 의해, 눈에 띄지 않게 저질러지는 커다란 악이다.",
+		"author_kr": "존 리번스",
+		"category": "Programming Languages"
+	},
+	{
+		"quote": "COBOL cripples the mind; its teaching should be regarded as a criminal offense.",
+		"author": "E.W. Dijkstra",
+		"quote_kr": "COBOL 은 사람의 마음을 망가뜨린다. 그걸 가르치는 건 범죄행위다.",
+		"author_kr": "E.W. 다익스트라",
+		"category": "Programming Languages"
+	},
+	{
+		"quote": "It is practically impossible to teach good programming to students that have had prior exposure to BASIC: as potential programmers they are mentally mutilated beyond hope of regeneration.",
+		"author": "E. W. Dijkstra",
+		"quote_kr": "BASIC을 먼저 배운 학생들에게 좋은 프로그래밍 스타일을 가르친다는 건 현실적으로 불가능하다. 그들의 마음은 회복할 수 없는 피해를 입은 것과 같다.",
+		"author_kr": "E. W. 다익스트라",
+		"category": "Programming Languages"
+	},
+	{
+		"quote": "I think Microsoft named .NET so it wouldn't show up in a Unix directory listing.",
+		"author": "Oktal",
+		"quote_kr": "내 생각에 MS가 .Net (닷넷) 이라고 이름을 붙인 이유는 유닉스 상에서 이 폴더가 안 보이게 하고 싶었던 것 같다.",
+		"author_kr": "옥탈",
+		"category": "Programming Languages"
+	},
+	{
+		"quote": "No matter how well structured, no programming language seems to prevent programmers from writing bad programs.",
+		"author": "Larry Flon",
+		"quote_kr": "아무리 좋은 구조화가 잘 되어 있더라도, 프로그래머가 나쁜 프로그램을 만드는 걸 막아주는 프로그래밍 언어는 없는 것 같다.",
+		"author_kr": "래리 플론",
+		"category": "Programming Languages"
+	},
+	{
+		"quote": "Creating a computer language is like walking through a park. Jurassic Park!!!",
+		"author": "Larry Wall",
+		"quote_kr": "컴퓨터 언어를 만드는 건 공원을 산책하는 것과 같다. '쥬라기 공원!!!'",
+		"author_kr": "래리 월",
+		"category": "Programming Languages"
+	},
+	{
+		"quote": "Fifty years of programming research, and we end up with C++?",
+		"author": "Richard A. O'Keefe",
+		"quote_kr": "50년간 연구를 했다. 결국 C++인가?",
+		"author_kr": "리처드 A. 오키프",
+		"category": "C/C++"
+	},
+	{
+		"quote": "Using C/C++ is like using a chainsaw with all the safety guards removed.",
+		"author": "Bob Gray",
+		"quote_kr": "C,C++을 쓰는 건 안전가드를 제거한 전기톱을 쓰는 것과 같다.",
+		"author_kr": "밥 그레이",
+		"category": "C/C++"
+	},
+	{
+		"quote": "In C++ it's harder to shoot yourself in the foot, but when you do, you blow off your whole leg.",
+		"author": "Bjarne Stroustrup",
+		"quote_kr": "C++ 에서는 스스로 발을 쏘는 행위는 거의 일어나지 않는다. 하지만 그런 일이 일어난다면 다리 전체가 날아가 버릴 거다.",
+		"author_kr": "비야네 스트롭스트룹",
+		"category": "C/C++"
+	},
+	{
+		"quote": "C++: Where friends have access to your private members.",
+		"author": "Gavin Russell Baker",
+		"quote_kr": "C++: 여기선 친구들이 당신의 Private Members에 접근할 수 있다.",
+		"author_kr": "개빈 러셀 베이커",
+		"category": "C/C++"
+	},
+	{
+		"quote": "One of the reasons the Roman Empire fell was because they had no zero, and thus no way to indicate successful termination of their C programs.",
+		"author": "Robert Firth",
+		"quote_kr": "로마제국이 멸망한 이유 중 하나는 0 이 없었기 때문이다. 그들은 C 프로그램의 종료를 제대로 표시할 방법이 없었다.",
+		"author_kr": "로버트 퍼스",
+		"category": "C/C++"
+	},
+	{
+		"quote": "Java is, in many ways, C++--.",
+		"author": "Michael Feldman",
+		"quote_kr": "자바는 많은 부분에서 C++- (C 뿔뿔 마이너스)이다.",
+		"author_kr": "마이클 펠드먼",
+		"category": "Java"
+	},
+	{
+		"quote": "Saying Java is good because it works on all OSes is like saying anal sex is good because it works on all genders.",
+		"author": "Alanna",
+		"quote_kr": "'자바가 모든 OS에서 작동하기 때문에 좋다.' 이렇게 말하는 건, '애널섹스는 아무나 하고 할 수 있기 때문에 좋다.' 이렇게 말하는 것과 같다.",
+		"author_kr": "알라나",
+		"category": "Java"
+	},
+	{
+		"quote": "Yes, Java is a great example of what a programming language should be like. But Java applications are a great example of what applications should not be like.",
+		"author": "pixadel",
+		"quote_kr": "맞아요. 자바는 프로그래밍 언어가 보여줄 수 있는 아주 좋은 사례입니다. 그러나 자바 어플리케이션은 절대 그렇게 만들어선 안된다는 걸 말해주는 아주 좋은 사례입니다.",
+		"author_kr": "픽사델",
+		"category": "Java"
+	},
+	{
+		"quote": "If Java had true garbage collection, most programs would delete themselves upon execution.",
+		"author": "Robert Sewell",
+		"quote_kr": "자바가 정말로 Garbage collection 을 한다면, 대부분의 프로그램들은 실행 중에 자기 자신을 지워버릴지도 모른다.",
+		"author_kr": "로버트 세웰",
+		"category": "Java"
+	},
+	{
+		"quote": "Software is like sex: it's better when it's free.",
+		"author": "Linus Torvalds",
+		"quote_kr": "소프트웨어는 섹스와 같아서 공짜가 더 좋다.",
+		"author_kr": "리누스 토발즈",
+		"category": "Open Source"
+	},
+	{
+		"quote": "People who are afraid of free software are people whose products are inferior to it.",
+		"author": "David Emery",
+		"quote_kr": "무료 소프트웨어를 두려워하는 사람들은 자신들의 제품이 그것보다 못하기 때문이다.",
+		"author_kr": "데이비드 에머리",
+		"category": "Open Source"
+	},
+	{
+		"quote": "Good code is its own best documentation.",
+		"author": "Steve McConnell",
+		"quote_kr": "훌륭한 코드는 훌륭한 문서보다 낫다.",
+		"author_kr": "스티브 맥코넬",
+		"category": "Code"
+	},
+	{
+		"quote": "Any code of your own that you haven't looked at for six or more months might as well have been written by someone else.",
+		"author": "Eagleson's Law",
+		"quote_kr": "당신이 6개월 이상 한 번도 보지 않은 코드는 다른 사람이 다시 만드는 게 훨씬 더 나을 수 있다.",
+		"author_kr": "이글슨의 법칙",
+		"category": "Code"
+	},
+	{
+		"quote": "The first 90 percent of the code accounts for the first 90 percent of the development time. The remaining 10 percent of the code accounts for the other 90 percent of the development time.",
+		"author": "Tom Cargill",
+		"quote_kr": "코드의 90%는 개발 시간의 90%를 설명해준다. 나머지 10%는 그 시간에 일어났던 다른 일의 90%를 설명해준다.",
+		"author_kr": "톰 카길",
+		"category": "Code"
+	},
+	{
+		"quote": "Good programmers use their brains, but good guidelines save us from having to think out every case.",
+		"author": "Francis Glassborow",
+		"quote_kr": "좋은 프로그래머는 자기 두뇌를 사용한다. 그러나 좋은 가이드라인은 모든 케이스를 고려해야만 하는 노력을 줄여준다.",
+		"author_kr": "프란시스 글래스보로우",
+		"category": "Software Development"
+	},
+	{
+		"quote": "There's rarely anything meaningful in software requirements. What matters is whether our solution solves the customer's problem.",
+		"author": "Jeff Atwood",
+		"quote_kr": "소프트웨어 개발요구사항에는, 의미있는 것들이 거의 없었다. 진짜 의미있는 건, 우리의 솔루션이 고객의 문제를 해결해줄 수 있냐 하는 것이다.",
+		"author_kr": "제프 앳우드",
+		"category": "Software Development"
+	},
+	{
+		"quote": "Given the sorry state of our computer programs, software development is still a black art, and cannot yet be called an engineering discipline.",
+		"author": "Bill Clinton",
+		"quote_kr": "우리 컴퓨터 프로그램의 슬픈 상태를 고려해보면 소프트웨어 개발은 아직은 어둠의 마법이다. 아직은 엔지니어링이라고 부르기는 어렵다.",
+		"author_kr": "빌 클린턴",
+		"category": "Software Development"
+	},
+	{
+		"quote": "You can't have great software without a great team, and most teams behave like dysfunctional families.",
+		"author": "Jim McCarthy",
+		"quote_kr": "훌륭한 개발팀 없이 훌륭한 소프트웨어를 만들 수는 없다. 그런데, 많은 개발팀은 가족 내 문제아처럼 행동한다.",
+		"author_kr": "짐 맥카시",
+		"category": "Software Development"
+	},
+	{
+		"quote": "As soon as we started programming, we found to our surprise that it wasn't as easy to get programs right as we had thought. Debugging had to be discovered. I can remember the exact instant when I realized that a large part of my life from then on was going to be spent in finding mistakes in my own programs.",
+		"author": "Maurice Wilkes",
+		"quote_kr": "우리는 프로그래밍을 시작하자 마자, 생각했던대로 만들기 쉽지 않다는 것에 놀라게 된다. 그래서 Debugging이 만들어졌다. 나는, 인생의 대부분을 내 프로그램의 실수를 찾아내는데 낭비되고 있음을 알게 된 때를 정확히 기억한다.",
+		"author_kr": "모리스 윌크스",
+		"category": "Debugging"
+	},
+	{
+		"quote": "Debugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are, by definition, not smart enough to debug it.",
+		"author": "Brian Kernighan",
+		"quote_kr": "Debugging은 코드를 새로 만드는 것보다 두 배 더 어렵다. 만일 당신이 지금 힘들게 코드를 짜고 있다면, 디버깅할만큼 똑똑하지 않다는 뜻이기도 하다.",
+		"author_kr": "브라이언 커니헨",
+		"category": "Debugging"
+	},
+	{
+		"quote": "If debugging is the process of removing bugs, then programming must be the process of putting them in.",
+		"author": "Edsger W. Dijkstra",
+		"quote_kr": "만일 디버깅이 벌레를 잡는 과정이라면, 프로그래밍은 그걸 집어넣는 과정이다.",
+		"author_kr": "에츠허르 W. 다익스트라",
+		"category": "Debugging"
+	},
+	{
+		"quote": "It doesn't matter if it works on your computer. We're not shipping your computer.",
+		"author": "Vidiu Platon",
+		"quote_kr": "네 컴퓨터에서 돌아가는 건 중요하지 않다. 네 컴퓨터로 서비스할 게 아니기 때문이다.",
+		"author_kr": "비디우 플라톤",
+		"category": "Quality"
+	},
+	{
+		"quote": "A program is like sex: one mistake and you have to support it for the rest of your life.",
+		"author": "Michael Sinz",
+		"quote_kr": "프로그램은 섹스와 같다. 한 번의 실수로 평생을 지원해야 한다.",
+		"author_kr": "마이클 신즈",
+		"category": "Quality"
+	},
+	{
+		"quote": "There are two ways to write error-free programs; only the third one works.",
+		"author": "Alan J. Perlis",
+		"quote_kr": "에러 없는 프로그램을 만드는 데는 두가지 방법이 있다. 하지만, 작동하는 건 세번째 것이다.",
+		"author_kr": "앨런 J. 펄리스",
+		"category": "Quality"
+	},
+	{
+		"quote": "You can either have software quality, or you can have pointer arithmetic, but you cannot have both at the same time.",
+		"author": "Bertrand Meyer",
+		"quote_kr": "당신은 소프트웨어 품질을 추구할 수도 있고, Pointer 연산을 처리할 수도 있다. 그러나 두 개를 동시에 할 수는 없다.",
+		"author_kr": "베르트랑 마이어",
+		"category": "Quality"
+	},
+	{
+		"quote": "If a software company were like McDonald's, when one out of hundreds of Big Macs gave you food poisoning, they'd probably say: 'Sorry, here are two coupons...'",
+		"author": "Mark Minasi",
+		"quote_kr": "만일 소프트웨어 회사가 맥도날드라면, 수백 개의 빅맥 중 하나가 식중독을 일으켰을 때 아마 이렇게 말했을거다. '죄송합니다. 고객님. 여기 쿠폰 두 장을 받으세요…'",
+		"author_kr": "마크 미나시",
+		"category": "Quality"
+	},
+	{
+		"quote": "Always code as if the person who ends up maintaining your code will be a violent psychopath who knows where you live.",
+		"author": "Martin Golding",
+		"quote_kr": "항상 이런 생각으로 개발에 임하라. '내 코드를 유지보수할 개발자는 싸이코패쓰일 거다. 그리고 아마 내가 어디 사는지 알고 싶어하겠지.'",
+		"author_kr": "마틴 골딩",
+		"category": "Quality"
+	},
+	{
+		"quote": "To err is human, but to really foul things up you need a computer.",
+		"author": "Paul Ehrlich",
+		"quote_kr": "실수는 사람의 것이다. 하지만 정말 일을 엉망으로 만들고 싶다면 컴퓨터가 필요하다.",
+		"author_kr": "폴 에를리히",
+		"category": "Quality"
+	},
+	{
+		"quote": "Computers make it easier to do things faster than any other invention in human history - with the exception of guns and tequila.",
+		"author": "Mitch Radcliffe",
+		"quote_kr": "컴퓨터는 그동안 인류 역사에서 발명했던 그 어떠한 것들 보다 더 빠르고 더 많은 실수들을 사람들이 하게 만든다. – 권총과 데낄라를 제외하고는.",
+		"author_kr": "미치 래드클리프",
+		"category": "Quality"
+	},
+	{
+		"quote": "Everything that can be invented has been invented.",
+		"author": "Charles H. Duell",
+		"quote_kr": "발명될 수 있는 것은 모두 발명되었다.",
+		"author_kr": "찰스 H. 듀엘",
+		"category": "Predictions"
+	},
+	{
+		"quote": "I think there is a world market for maybe five computers.",
+		"author": "Thomas J. Watson",
+		"quote_kr": "내 생각에는 전 세계의 컴퓨터 수요가, 약 5대 정도 있을 것 같다.",
+		"author_kr": "토마스 J. 왓슨",
+		"category": "Predictions"
+	},
+	{
+		"quote": "It would appear that we have reached the limits of what it is possible to achieve with computer technology.",
+		"author": "John Von Neumann",
+		"quote_kr": "말하기 조심스럽고 어리석게 들릴지도 모르겠지만, 우리는 컴퓨터 기술로 이룰 수 있는 것들의 한계에 이른 것처럼 보인다.",
+		"author_kr": "존 폰 노이만",
+		"category": "Predictions"
+	},
+	{
+		"quote": "But what ... is it good for?",
+		"author": "IBM Engineer, at a microchip conference in 1968",
+		"quote_kr": "그런데 그게 무엇에 좋나요?",
+		"author_kr": "IBM 엔지니어, 1968년 마이크로칩 컨퍼런스에서",
+		"category": "Predictions"
+	},
+	{
+		"quote": "There is no reason anyone would want a computer in their home.",
+		"author": "Ken Olson",
+		"quote_kr": "사람들이 자기 집에 컴퓨터를 사둘 이유는 전혀 없다.",
+		"author_kr": "켄 올슨",
+		"category": "Predictions"
+	},
+	{
+		"quote": "640K ought to be enough for anybody.",
+		"author": "Bill Gates",
+		"quote_kr": "메모리는 640KB 이면 모든 사람들에게 충분하다.",
+		"author_kr": "빌 게이츠",
+		"category": "Predictions"
+	},
+	{
+		"quote": "Windows NT supports 2GB of RAM, because no application will ever need more than that.",
+		"author": "Microsoft",
+		"quote_kr": "윈도우 NT는 메모리를 2GB 까지 지원합니다. 왜냐하면 2GB 이상을 필요로 하는 어플리케이션은 없을 거니까요.",
+		"author_kr": "마이크로소프트",
+		"category": "Predictions"
+	},
+	{
+		"quote": "We'll never have a paperless office until the Palm Pilot folks come out with WipeMe 1.0.",
+		"author": "Andy Pierson",
+		"quote_kr": "우리는 팜파일럿 족들이 WipeMe1.0을 들고 나올 때까지 절대 종이 없는 사무실을 만들지 못할 것이다.",
+		"author_kr": "앤디 피어슨",
+		"category": "Predictions"
+	},
+	{
+		"quote": "At this rate, our muscles will atrophy until all we have left is a finger to push buttons.",
+		"author": "Frank Lloyd Wright",
+		"quote_kr": "이대로면 사람들 근육이 다 퇴화해 버려서, 버튼 누를 손가락만 남을 것이다.",
+		"author_kr": "프랭크 로이드 라이트",
+		"category": "Predictions"
+	},
+	{
+		"quote": "Software is like sex. One mistake and you have to support it for the rest of your life.",
+		"author": "Michael Sinz",
+		"quote_kr": "소프트웨어는 섹스와 같다. 한 번의 실수로 평생을 지원해야 한다.",
+		"author_kr": "마이클 신즈",
+		"category": "Quality"
+	},
+    {
+        "quote": "If you need more than 3 levels of indentation, you're screwed anyway, and should fix your program.",
+        "author": "Linus Torvalds",
+        "quote_kr": "들여쓰기가 3단계 이상 필요하다면, 어차피 망한 거고, 프로그램이나 다시 고쳐라.",
+        "author_kr": "리누스 토발즈",
+        "category": "Code"
+    }
+]

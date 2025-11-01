@@ -1,0 +1,49 @@
+{
+  "name": "programming-quotes-korean",
+  "version": "1.0.0",
+  "description": "A collection of programming quotes translated into Korean (한국어로 번역된 프로그래밍 명언 모음)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "quotes",
+    "programming",
+    "korean",
+    "inspirational",
+    "developers",
+    "coding",
+    "typescript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/daniel2231/programming-quotes-korean.git"
+  },
+  "bugs": {
+    "url": "https://github.com/daniel2231/programming-quotes-korean/issues"
+  },
+  "homepage": "https://github.com/daniel2231/programming-quotes-korean#readme",
+  "files": [
+    "dist",
+    "quotes.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^20.0.0",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.1.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
