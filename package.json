@@ -1,6 +1,6 @@
 {
   "name": "programming-quotes-korean",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A collection of programming quotes translated into Korean (한국어로 번역된 프로그래밍 명언 모음)",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
