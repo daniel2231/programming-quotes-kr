@@ -260,21 +260,6 @@ console.log(`\n"${quote.quote_kr}" - ${quote.author_kr}\n`);
 
 ## 개발
 
-### 프로젝트 구조
-
-```
-programming-quotes-korean/
-├── src/
-│   ├── index.ts          # 메인 파일
-│   └── types.ts          # 타입 정의
-├── data/
-│   └── quotes.json       # 명언 데이터
-├── dist/                 # 빌드 결과물
-├── package.json
-├── tsconfig.json
-└── README.md
-```
-
 ### 빌드
 
 ```bash
@@ -284,7 +269,17 @@ npm run build
 ### 테스트
 
 ```bash
+# 의존성 설치
+npm install
+
+# 테스트 실행
 npm test
+
+# Watch 모드로 테스트
+npm run test:watch
+
+# 커버리지 확인
+npm run test:coverage
 ```
 
 ## 기여하기
