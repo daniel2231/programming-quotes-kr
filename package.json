@@ -1,6 +1,6 @@
 {
-  "name": "programming-quotes-korean",
-  "version": "1.0.1",
+  "name": "programming-quotes-ko",
+  "version": "1.0.0",
   "description": "A collection of programming quotes translated into Korean (한국어로 번역된 프로그래밍 명언 모음)",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -24,12 +24,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/daniel2231/programming-quotes-korean.git"
+    "url": "https://github.com/daniel2231/programming-quotes-ko.git"
   },
   "bugs": {
-    "url": "https://github.com/daniel2231/programming-quotes-korean/issues"
+    "url": "https://github.com/daniel2231/programming-quotes-ko/issues"
   },
-  "homepage": "https://github.com/daniel2231/programming-quotes-korean#readme",
+  "homepage": "https://github.com/daniel2231/programming-quotes-ko#readme",
   "files": [
     "dist",
     "quotes.json",

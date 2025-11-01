@@ -11,7 +11,7 @@ import {
 	Quote,
 } from '../src/index';
 
-describe('programming-quotes-korean', () => {
+describe('programming-quotes-ko', () => {
 	describe('getRandomQuote', () => {
 		it('should return a quote object with all required fields', () => {
 			const quote = getRandomQuote();
@@ -288,8 +288,8 @@ describe('programming-quotes-korean', () => {
 
 			quotes.forEach((quote) => {
 				// Both English and Korean should exist and be different
-                expect(quote.quote).not.toBe(quote.quote_kr);
-                // Author names can be same in some cases (e.g., "C3PO"), so we just check they are non-empty
+				expect(quote.quote).not.toBe(quote.quote_kr);
+				// Author names can be same in some cases (e.g., "C3PO"), so we just check they are non-empty
 				// Both should be non-empty
 				expect(quote.quote.trim().length).toBeGreaterThan(0);
 				expect(quote.quote_kr.trim().length).toBeGreaterThan(0);
