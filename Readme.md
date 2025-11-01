@@ -136,7 +136,7 @@ allQuotes.forEach(q => {
 });
 ```
 
-## 📖 API
+## API
 
 ### Types
 
@@ -217,7 +217,7 @@ const count = getQuoteCount();
 const counts = getQuoteCountByCategory();
 ```
 
-## 📚 카테고리 목록
+## 카테고리 목록
 
 TODO: 추후 더 좋은 카테고리 분류로 개선
 
@@ -305,7 +305,3 @@ npm run test:coverage
   "category": "카테고리"
 }
 ```
-
-## 라이선스
-
-MIT © 2025 Kang Dongheon
